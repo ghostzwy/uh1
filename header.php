@@ -15,13 +15,20 @@
         .navbar {
             background: linear-gradient(to right, #2c3e50, #3498db);
             padding: 0 2rem;
-            height: 70px;
+            height: 140px;
             display: flex;
             justify-content: center;
             align-items: center;
             box-shadow: 0 2px 15px rgba(0,0,0,0.1);
         }
-
+nav h1{
+        text-align: center;
+        color: #1a237e;
+        margin-bottom: 30px;
+        font-weight: 600;
+        display: flex;
+        margin-left: 400px;
+}
         nav ul {
             list-style-type: none;
             margin: 0;
@@ -29,6 +36,7 @@
             display: flex;
             gap: 0.5rem;
             align-items: center;
+            margin-bottom: 10px;
         }
 
         nav ul li a {
@@ -48,7 +56,8 @@
 </head>
 <body>
             <div class="navbar">
-            <nav>
+                <nav>
+                <h1>Ujian harian-menu input</h1>
                 <ul>
                 <li><a href="index.php?tipe=variabel">variabel</a></li>
                 <li><a href="index.php?tipe=tipedata">tipe data</a></li>

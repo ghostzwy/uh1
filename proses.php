@@ -117,7 +117,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
 </style>
 <?php
 
-include 'header.php';
+include "header.php";
 ?>
 <h1>Hasil Pengiriman Data</h1>
 <div class="container-main">
@@ -127,8 +127,8 @@ include 'header.php';
     switch ($tipe) {
         case 'variabel':
             echo "<h3>variabel</h3>";
-            echo "<p>Nilai: <strong>{$input1}</strong></p>";
-            echo "<p>Nilai: <strong>{$input2}</strong></p>";
+            echo "<p>input 1 : <strong>{$input1}</strong></p>";
+            echo "<p>input 2 <strong>{$input2}</strong></p>";
             break;
 
         case 'tipedata':
@@ -183,11 +183,13 @@ include 'header.php';
                 break;
             case 'logika':
                 if(is_bool($input1) && is_bool($input2)){
-                    echo "logika AND: " ,($input1 && $input2) ? "true" : "false" ,  "<br>";
-                    echo "OR: ", ($input1 || $input2) ? "true" : "false", "<br>";
-                    echo "NOT: ", !$input1 ? "true" : "false", "<br>";  
-                    echo "X xor Y (X xor Y): ", ($input1 xor $input2) ? "true" : "false", "<br>";
-                    
+                    echo "<h3>Operasi Logika</h3>";
+                    echo "Input 1: "; var_dump($input1); echo "<br>";
+                    echo "Input 2: "; var_dump($input2); echo "<br>";
+                    echo "AND: "; var_dump($input1 && $input2); echo "<br>";
+                    echo "OR: "; var_dump($input1 || $input2); echo "<br>";
+                    echo "NOT Input 1: "; var_dump(!$input1); echo "<br>";
+                    echo "XOR: "; var_dump($input1 xor $input2); echo "<br>";
                 }
                 break;
             case "array";
